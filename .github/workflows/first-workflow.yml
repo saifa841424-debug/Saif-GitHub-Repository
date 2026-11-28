@@ -1,5 +1,8 @@
 name: My First Workflow
 
+env:
+  NAME: Saif
+
 on:
   push:
     branches:
@@ -11,4 +14,4 @@ jobs:
 
     steps:
       - name: Welcome
-        run: echo "Hello Saif! My first GitHub Actions workflow is working."
+        run: echo "Hello $NAME! Welcome to GitHub Actions."
